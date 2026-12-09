@@ -253,6 +253,9 @@
     <Filter Include="EntryPoints">
       <UniqueIdentifier>{95ddae8d-0dcc-4c4c-a44b-04135f59fdc5}</UniqueIdentifier>
     </Filter>
+    <Filter Include="GameMemoryValidation">
+      <UniqueIdentifier>{9e36352d-5123-42d5-964f-b0f4858c4a90}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="CS2\Classes\C_CSGameRules.h">
@@ -1009,9 +1012,6 @@
     <ClInclude Include="Features\Visuals\PlayerInfoInWorld\PlayerInfoInWorld.h">
       <Filter>Features\Visuals\PlayerInfoInWorld</Filter>
     </ClInclude>
-    <ClInclude Include="Features\Visuals\PlayerInfoInWorld\PlayerInfoInWorldContext.h">
-      <Filter>Features\Visuals\PlayerInfoInWorld</Filter>
-    </ClInclude>
     <ClInclude Include="Features\Visuals\PlayerInfoInWorld\PlayerInfoInWorldPanelFactory.h">
       <Filter>Features\Visuals\PlayerInfoInWorld</Filter>
     </ClInclude>
@@ -1027,13 +1027,7 @@
     <ClInclude Include="Features\Visuals\PlayerInfoInWorld\ActiveWeaponAmmo\PlayerActiveWeaponAmmoPanel.h">
       <Filter>Features\Visuals\PlayerInfoInWorld\ActiveWeaponAmmo</Filter>
     </ClInclude>
-    <ClInclude Include="Features\Visuals\PlayerInfoInWorld\ActiveWeaponAmmo\PlayerActiveWeaponAmmoPanelContext.h">
-      <Filter>Features\Visuals\PlayerInfoInWorld\ActiveWeaponAmmo</Filter>
-    </ClInclude>
     <ClInclude Include="Features\Visuals\PlayerInfoInWorld\PlayerHealth\PlayerHealthPanel.h">
-      <Filter>Features\Visuals\PlayerInfoInWorld\PlayerHealth</Filter>
-    </ClInclude>
-    <ClInclude Include="Features\Visuals\PlayerInfoInWorld\PlayerHealth\PlayerHealthPanelContext.h">
       <Filter>Features\Visuals\PlayerInfoInWorld\PlayerHealth</Filter>
     </ClInclude>
     <ClInclude Include="Features\Visuals\PlayerInfoInWorld\PlayerHealth\PlayerHealthPanelParams.h">
@@ -1045,16 +1039,10 @@
     <ClInclude Include="Features\Visuals\PlayerInfoInWorld\PlayerPositionArrow\PlayerPositionArrowPanel.h">
       <Filter>Features\Visuals\PlayerInfoInWorld\PlayerPositionArrow</Filter>
     </ClInclude>
-    <ClInclude Include="Features\Visuals\PlayerInfoInWorld\PlayerPositionArrow\PlayerPositionArrowPanelContext.h">
-      <Filter>Features\Visuals\PlayerInfoInWorld\PlayerPositionArrow</Filter>
-    </ClInclude>
     <ClInclude Include="Features\Visuals\PlayerInfoInWorld\PlayerPositionArrow\PlayerPositionArrowPanelParams.h">
       <Filter>Features\Visuals\PlayerInfoInWorld\PlayerPositionArrow</Filter>
     </ClInclude>
     <ClInclude Include="Features\Visuals\PlayerInfoInWorld\PlayerStateIcons\PlayerStateIconsPanel.h">
-      <Filter>Features\Visuals\PlayerInfoInWorld\PlayerStateIcons</Filter>
-    </ClInclude>
-    <ClInclude Include="Features\Visuals\PlayerInfoInWorld\PlayerStateIcons\PlayerStateIconsPanelContext.h">
       <Filter>Features\Visuals\PlayerInfoInWorld\PlayerStateIcons</Filter>
     </ClInclude>
     <ClInclude Include="Features\Visuals\PlayerInfoInWorld\PlayerStateIcons\PlayerStateIconsPanelParams.h">
@@ -1219,13 +1207,7 @@
     <ClInclude Include="Features\Visuals\PlayerInfoInWorld\PlayerWeaponIcon\ActiveWeaponIcon\PlayerActiveWeaponIconPanel.h">
       <Filter>Features\Visuals\PlayerInfoInWorld\PlayerWeaponIcon\ActiveWeaponIcon</Filter>
     </ClInclude>
-    <ClInclude Include="Features\Visuals\PlayerInfoInWorld\PlayerWeaponIcon\ActiveWeaponIcon\PlayerActiveWeaponIconPanelContext.h">
-      <Filter>Features\Visuals\PlayerInfoInWorld\PlayerWeaponIcon\ActiveWeaponIcon</Filter>
-    </ClInclude>
     <ClInclude Include="Features\Visuals\PlayerInfoInWorld\PlayerWeaponIcon\BombIcon\PlayerBombIconPanel.h">
-      <Filter>Features\Visuals\PlayerInfoInWorld\PlayerWeaponIcon\BombIcon</Filter>
-    </ClInclude>
-    <ClInclude Include="Features\Visuals\PlayerInfoInWorld\PlayerWeaponIcon\BombIcon\PlayerBombIconPanelContext.h">
       <Filter>Features\Visuals\PlayerInfoInWorld\PlayerWeaponIcon\BombIcon</Filter>
     </ClInclude>
     <ClInclude Include="Features\Visuals\PlayerInfoInWorld\PlayerWeaponIcon\PlayerWeaponIconPanel.h">
@@ -1236,9 +1218,6 @@
     </ClInclude>
     <ClInclude Include="Features\Visuals\PlayerInfoInWorld\PlayerWeaponIcon\BombIcon\PlayerBombIconPanelParams.h">
       <Filter>Features\Visuals\PlayerInfoInWorld\PlayerWeaponIcon\BombIcon</Filter>
-    </ClInclude>
-    <ClInclude Include="Features\Visuals\PlayerInfoInWorld\PlayerWeaponIcon\PlayerWeaponIconPanelContext.h">
-      <Filter>Features\Visuals\PlayerInfoInWorld\PlayerWeaponIcon</Filter>
     </ClInclude>
     <ClInclude Include="CS2\Constants\SceneObjectAttributeNames.h">
       <Filter>CS2\Constants</Filter>
@@ -1471,13 +1450,7 @@
     <ClInclude Include="GameClient\Hud\BombStatus\BombStatusPanel.h">
       <Filter>GameClient\Hud\BombStatus</Filter>
     </ClInclude>
-    <ClInclude Include="GameClient\Hud\BombStatus\BombStatusPanelContext.h">
-      <Filter>GameClient\Hud\BombStatus</Filter>
-    </ClInclude>
     <ClInclude Include="GameClient\Hud\BombStatus\BombStatusPanelManager.h">
-      <Filter>GameClient\Hud\BombStatus</Filter>
-    </ClInclude>
-    <ClInclude Include="GameClient\Hud\BombStatus\BombStatusPanelManagerContext.h">
       <Filter>GameClient\Hud\BombStatus</Filter>
     </ClInclude>
     <ClInclude Include="GameClient\Hud\BombStatus\BombStatusPanelState.h">
@@ -1917,6 +1890,21 @@
     </ClInclude>
     <ClInclude Include="GameClient\Entities\WeaponVData.h">
       <Filter>GameClient\Entities</Filter>
+    </ClInclude>
+    <ClInclude Include="Platform\Windows\WindowsMemory.h">
+      <Filter>Platform\Windows</Filter>
+    </ClInclude>
+    <ClInclude Include="GameMemoryValidation\GameMemoryValidatorState.h">
+      <Filter>GameMemoryValidation</Filter>
+    </ClInclude>
+    <ClInclude Include="GameMemoryValidation\MemoryValidationStatus.h">
+      <Filter>GameMemoryValidation</Filter>
+    </ClInclude>
+    <ClInclude Include="GameMemoryValidation\GameMemoryValidator.h">
+      <Filter>GameMemoryValidation</Filter>
+    </ClInclude>
+    <ClInclude Include="Platform\PlatformMemory.h">
+      <Filter>Platform</Filter>
     </ClInclude>
   </ItemGroup>
   <ItemGroup>
