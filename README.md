@@ -1,4 +1,4 @@
-# Osiris
+# Osiris with auto-compilation
 
 [![Windows](https://github.com/danielkrupinski/Osiris/actions/workflows/windows.yml/badge.svg?branch=master&event=push)](https://github.com/danielkrupinski/Osiris/actions/workflows/windows.yml)
 [![Linux](https://github.com/danielkrupinski/Osiris/actions/workflows/linux.yml/badge.svg?branch=master&event=push)](https://github.com/danielkrupinski/Osiris/actions/workflows/linux.yml)
@@ -41,8 +41,8 @@ Cross-platform (Windows, Linux) game hack for **Counter-Strike 2** with GUI and 
 
 ## Downloading pre-built binaries
 
-* [Latest MSVC build for Windows](https://nightly.link/danielkrupinski/Osiris/workflows/windows/master/Osiris_windows-2025_msbuild_MSVC_Release.zip)
-* [Latest g++ build for Linux](https://nightly.link/danielkrupinski/Osiris/workflows/linux/master/Osiris_ubuntu-24.04_cmake_g%2B%2B-16_Release.zip)
+* [Latest MSVC build for Windows](https://nightly.link/meltingblood/Osiris/workflows/windows/master/Osiris_windows-2025_msbuild_MSVC_Release.zip)
+* [Latest g++ build for Linux](https://nightly.link/meltingblood/Osiris/workflows/linux/master/Osiris_ubuntu-24.04_cmake_g%2B%2B-16_Release.zip)
 
 ## Compiling
 
